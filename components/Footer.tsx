@@ -106,7 +106,7 @@ export async function Footer() {
 
         <p
           aria-hidden
-          className="display pointer-events-none select-none whitespace-nowrap py-6 text-center text-[clamp(2.25rem,9.5vw,10.5rem)] leading-none text-ivory/[0.045]"
+          className="display pointer-events-none select-none whitespace-nowrap py-6 text-center text-[clamp(2.25rem,9.5vw,10.5rem)] leading-none text-ivory/4.5"
         >
           Northstone Construction
         </p>

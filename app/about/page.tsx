@@ -74,10 +74,10 @@ export default function AboutPage() {
         <div className="container-x grid items-center gap-16 lg:grid-cols-12 lg:gap-10">
           <div className="relative lg:col-span-6">
             <Reveal>
-              <ParallaxImage src={img.joinery} alt="Carpenter cutting timber on site" sizes="(min-width: 1024px) 50vw, 100vw" className="aspect-[4/5]" />
+              <ParallaxImage src={img.joinery} alt="Carpenter cutting timber on site" sizes="(min-width: 1024px) 50vw, 100vw" className="aspect-4/5" />
             </Reveal>
             <Reveal delay={0.2} className="absolute -bottom-10 right-4 hidden w-56 md:block lg:-right-10">
-              <div className="relative aspect-[3/4] overflow-hidden border-8 border-ivory">
+              <div className="relative aspect-3/4 overflow-hidden border-8 border-ivory">
                 <Image src={img.plans} alt="Building plans being drafted" fill sizes="240px" className="object-cover" />
               </div>
             </Reveal>
